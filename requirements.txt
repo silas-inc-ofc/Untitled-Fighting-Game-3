@@ -1,0 +1,6 @@
+matplotlib>=3.10.8
+numba>=0.63.1
+numpy>=2.2.6
+opencv-python>=4.11.0.86
+pycolornames>=1.1.0
+pygame>=2.6.1

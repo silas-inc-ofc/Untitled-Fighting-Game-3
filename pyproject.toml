@@ -1,0 +1,14 @@
+[UntitledFightingGameR]
+name = "untitled-fighting-game-3.0.4-by-silas-inc"
+version = "3.0.4"
+description = "this is a game made by silas. Although most of the media is made by silas, some other media like the music and sprites were borrowed from other games."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "matplotlib>=3.10.8",
+    "numba>=0.63.1",
+    "numpy>=2.2.6",
+    "opencv-python>=4.11.0.86",
+    "pycolornames>=1.1.0",
+    "pygame>=2.6.1",
+]
